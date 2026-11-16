@@ -1,0 +1,339 @@
+{
+  "id": "2026-11-16",
+  "title": "November 16–22, 2026",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "updatedAt": "2026-11-15",
+  "days": [
+    {
+      "day": "Monday",
+      "date": "2026-11-16",
+      "breakfast": {
+        "name": "MIND smoothie + eggs",
+        "dusty": [
+          "1 MIND smoothie with updated honey and flaxseed",
+          "2 scrambled eggs"
+        ],
+        "sam": [
+          "1 MIND smoothie with updated honey and flaxseed",
+          "1 egg"
+        ],
+        "recipeId": null,
+        "note": "Usual weekday breakfast; smoothie uses half the former honey and twice the former flaxseed."
+      },
+      "lunch": {
+        "name": "Flexible lunch",
+        "dusty": [
+          "lunch of choice"
+        ],
+        "sam": [
+          "lunch of choice"
+        ],
+        "recipeId": null,
+        "note": "No lunch selected in approved draft."
+      },
+      "dinner": {
+        "name": "Hawaiian chicken tacos with pineapple and slaw",
+        "dusty": [
+          "crockpot Hawaiian chicken",
+          "pineapple",
+          "tortillas",
+          "slaw"
+        ],
+        "sam": [
+          "crockpot Hawaiian chicken",
+          "pineapple",
+          "tortillas",
+          "slaw"
+        ],
+        "recipeId": "hawaiian-chicken-tacos",
+        "note": "Use Hawaiian taco ingredients already on hand. Prepare extra chicken for Tuesday lunch."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Tuesday",
+      "date": "2026-11-17",
+      "breakfast": {
+        "name": "Local coffee-shop breakfast",
+        "dusty": [
+          "egg breakfast sandwich",
+          "coffee or tea"
+        ],
+        "sam": [
+          "egg breakfast sandwich",
+          "coffee or tea"
+        ],
+        "recipeId": null,
+        "note": "Usual Tuesday/Friday breakfast."
+      },
+      "lunch": {
+        "name": "Leftover Hawaiian chicken tacos",
+        "dusty": [
+          "leftover Hawaiian chicken",
+          "tortillas",
+          "slaw"
+        ],
+        "sam": [
+          "leftover Hawaiian chicken",
+          "tortillas",
+          "slaw"
+        ],
+        "recipeId": "hawaiian-chicken-tacos",
+        "note": "Refrigerate leftover cooked chicken promptly; assemble tacos fresh on Tuesday."
+      },
+      "dinner": {
+        "name": "Spaghetti with homemade chicken meatballs, marinara and spinach salad",
+        "dusty": [
+          "spaghetti",
+          "homemade chicken meatballs",
+          "marinara sauce",
+          "spinach salad"
+        ],
+        "sam": [
+          "spaghetti",
+          "homemade chicken meatballs",
+          "marinara sauce",
+          "spinach salad"
+        ],
+        "recipeId": "spaghetti-meatballs",
+        "note": "Tuesday pasta night. Use chicken meatball ingredients on hand; make enough for Wednesday lunch. Chicken meatballs replace the standard turkey or frozen meatballs."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Wednesday",
+      "date": "2026-11-18",
+      "breakfast": {
+        "name": "MIND smoothie + eggs",
+        "dusty": [
+          "1 MIND smoothie with updated honey and flaxseed",
+          "2 scrambled eggs"
+        ],
+        "sam": [
+          "1 MIND smoothie with updated honey and flaxseed",
+          "1 egg"
+        ],
+        "recipeId": null,
+        "note": "Usual weekday breakfast; smoothie uses half the former honey and twice the former flaxseed."
+      },
+      "lunch": {
+        "name": "Leftover spaghetti and chicken meatballs",
+        "dusty": [
+          "leftover spaghetti",
+          "leftover homemade chicken meatballs",
+          "marinara sauce"
+        ],
+        "sam": [
+          "leftover spaghetti",
+          "leftover homemade chicken meatballs",
+          "marinara sauce"
+        ],
+        "recipeId": "spaghetti-meatballs",
+        "note": "Reserve portions at Tuesday dinner."
+      },
+      "dinner": {
+        "name": "Lemon-garlic salmon with roasted potatoes and broccoli",
+        "dusty": [
+          "salmon fillet",
+          "lemon and garlic",
+          "roasted baby potatoes",
+          "roasted broccoli"
+        ],
+        "sam": [
+          "salmon fillet",
+          "lemon and garlic",
+          "roasted baby potatoes",
+          "roasted broccoli"
+        ],
+        "recipeId": null,
+        "note": "Use frozen salmon and broccoli; roast potatoes and broccoli together."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Thursday",
+      "date": "2026-11-19",
+      "breakfast": {
+        "name": "MIND smoothie + eggs",
+        "dusty": [
+          "1 MIND smoothie with updated honey and flaxseed",
+          "2 scrambled eggs"
+        ],
+        "sam": [
+          "1 MIND smoothie with updated honey and flaxseed",
+          "1 egg"
+        ],
+        "recipeId": null,
+        "note": "Usual weekday breakfast; smoothie uses half the former honey and twice the former flaxseed."
+      },
+      "lunch": {
+        "name": "Flexible lunch",
+        "dusty": [
+          "lunch of choice"
+        ],
+        "sam": [
+          "lunch of choice"
+        ],
+        "recipeId": null,
+        "note": "No lunch selected in approved draft."
+      },
+      "dinner": {
+        "name": "Broccoli cheddar and white bean soup with whole-grain toast",
+        "dusty": [
+          "broccoli",
+          "sharp cheddar",
+          "low-sodium broth",
+          "cannellini beans",
+          "spinach",
+          "whole-grain toast"
+        ],
+        "sam": [
+          "broccoli",
+          "sharp cheddar",
+          "low-sodium broth",
+          "cannellini beans",
+          "spinach",
+          "whole-grain toast"
+        ],
+        "recipeId": "broccoli-cheddar-soup",
+        "note": "Blend rinsed white beans into the soup for a creamy texture. Make enough for Friday lunch; use frozen broccoli."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Friday",
+      "date": "2026-11-20",
+      "breakfast": {
+        "name": "Local coffee-shop breakfast",
+        "dusty": [
+          "egg breakfast sandwich",
+          "coffee or tea"
+        ],
+        "sam": [
+          "egg breakfast sandwich",
+          "coffee or tea"
+        ],
+        "recipeId": null,
+        "note": "Usual Tuesday/Friday breakfast."
+      },
+      "lunch": {
+        "name": "Leftover broccoli cheddar and white bean soup",
+        "dusty": [
+          "leftover broccoli cheddar and white bean soup",
+          "whole-grain toast, if desired"
+        ],
+        "sam": [
+          "leftover broccoli cheddar and white bean soup",
+          "whole-grain toast, if desired"
+        ],
+        "recipeId": "broccoli-cheddar-soup",
+        "note": "Refrigerate soup promptly on Thursday and reheat for lunch."
+      },
+      "dinner": {
+        "name": "Takeout in Cookeville",
+        "dusty": [
+          "takeout dinner of choice"
+        ],
+        "sam": [
+          "takeout dinner of choice"
+        ],
+        "recipeId": null,
+        "note": "Two options from the approved draft: pizza with Greek salad, or a chicken bowl/wrap from The Iron Kitchen."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Saturday",
+      "date": "2026-11-21",
+      "breakfast": {
+        "name": "Pancakes",
+        "dusty": [
+          "pancakes",
+          "eggs or fruit as desired"
+        ],
+        "sam": [
+          "pancakes",
+          "eggs or fruit as desired"
+        ],
+        "recipeId": null,
+        "note": "Household Saturday breakfast default."
+      },
+      "lunch": {
+        "name": "Flexible lunch",
+        "dusty": [
+          "lunch of choice"
+        ],
+        "sam": [
+          "lunch of choice"
+        ],
+        "recipeId": null,
+        "note": "No lunch selected in approved draft."
+      },
+      "dinner": {
+        "name": "Flexible dinner or leftovers",
+        "dusty": [
+          "leftovers or dinner of choice"
+        ],
+        "sam": [
+          "leftovers or dinner of choice"
+        ],
+        "recipeId": null,
+        "note": "No additional cooking planned."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Sunday",
+      "date": "2026-11-22",
+      "breakfast": {
+        "name": "Flexible breakfast",
+        "dusty": [
+          "breakfast of choice"
+        ],
+        "sam": [
+          "breakfast of choice"
+        ],
+        "recipeId": null,
+        "note": "Household Sunday breakfast default."
+      },
+      "lunch": {
+        "name": "Flexible lunch",
+        "dusty": [
+          "lunch of choice"
+        ],
+        "sam": [
+          "lunch of choice"
+        ],
+        "recipeId": null,
+        "note": "No lunch selected in approved draft."
+      },
+      "dinner": {
+        "name": "Flexible dinner or leftovers",
+        "dusty": [
+          "leftovers or dinner of choice"
+        ],
+        "sam": [
+          "leftovers or dinner of choice"
+        ],
+        "recipeId": null,
+        "note": "No additional cooking planned."
+      },
+      "dayNotes": []
+    }
+  ],
+  "groceries": [
+    "Baby spinach (1 container; Tuesday salad and Thursday soup)",
+    "Yellow onion (1–2, for Thursday soup if needed)",
+    "Garlic (for Wednesday salmon and Thursday soup)",
+    "Lemons (2, for Wednesday salmon)",
+    "Spaghetti (1 box, preferably whole wheat)",
+    "Tomato basil marinara sauce (1 jar)",
+    "Baby potatoes (1 bag, Wednesday)",
+    "Sharp cheddar (1 bag, Thursday soup)",
+    "Low-sodium chicken or vegetable broth (1 carton, Thursday soup)",
+    "Cannellini beans (1 can, Thursday soup)",
+    "Whole-grain bread (1 loaf, Thursday and Friday)",
+    "Frozen broccoli: check on-hand supply for Wednesday and Thursday; buy more only if needed"
+  ]
+}
