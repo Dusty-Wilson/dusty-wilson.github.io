@@ -1,0 +1,372 @@
+{
+  "id": "2026-11-23",
+  "title": "November 23–29, 2026",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "updatedAt": "2026-11-22",
+  "days": [
+    {
+      "day": "Monday",
+      "date": "2026-11-23",
+      "breakfast": {
+        "name": "MIND smoothie + eggs",
+        "dusty": [
+          "1 MIND smoothie with updated honey and flaxseed",
+          "2 eggs"
+        ],
+        "sam": [
+          "1 MIND smoothie with updated honey and flaxseed",
+          "1 egg"
+        ],
+        "recipeId": null,
+        "note": "Usual weekday smoothie, with half the former honey and twice the former flaxseed."
+      },
+      "lunch": {
+        "name": "Sandwiches and fruit",
+        "dusty": [
+          "sandwich of choice",
+          "fruit"
+        ],
+        "sam": [
+          "sandwich of choice",
+          "fruit"
+        ],
+        "recipeId": null,
+        "note": ""
+      },
+      "dinner": {
+        "name": "Ground turkey, carrot and spinach rice bowls",
+        "dusty": [
+          "ground turkey",
+          "carrots",
+          "spinach",
+          "freshly cooked rice",
+          "chipotle mayo"
+        ],
+        "sam": [
+          "ground turkey",
+          "carrots",
+          "spinach",
+          "freshly cooked rice",
+          "chipotle mayo"
+        ],
+        "recipeId": "ground-turkey-carrot-spinach-bowls",
+        "note": "Household staple; cook rice fresh."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Tuesday",
+      "date": "2026-11-24",
+      "breakfast": {
+        "name": "Poet's coffee shop breakfast",
+        "dusty": [
+          "coffee-shop egg breakfast sandwich",
+          "coffee or tea"
+        ],
+        "sam": [
+          "coffee-shop egg breakfast sandwich",
+          "coffee or tea"
+        ],
+        "recipeId": null,
+        "note": "Usual Tuesday coffee-shop breakfast."
+      },
+      "lunch": {
+        "name": "Wraps or sandwiches",
+        "dusty": [
+          "wrap or sandwich of choice"
+        ],
+        "sam": [
+          "wrap or sandwich of choice"
+        ],
+        "recipeId": null,
+        "note": "Keep lunch simple before pasta night."
+      },
+      "dinner": {
+        "name": "Homemade carbonara with roasted broccoli",
+        "dusty": [
+          "pasta",
+          "bacon",
+          "eggs",
+          "Parmesan cheese",
+          "roasted broccoli"
+        ],
+        "sam": [
+          "pasta",
+          "bacon",
+          "eggs",
+          "Parmesan cheese",
+          "roasted broccoli"
+        ],
+        "recipeId": "pasta-carbonara",
+        "note": "Tuesday pasta night; household carbonara with roasted broccoli."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Wednesday",
+      "date": "2026-11-25",
+      "breakfast": {
+        "name": "No meals planned",
+        "dusty": [
+          "No meal planned"
+        ],
+        "sam": [
+          "No meal planned"
+        ],
+        "recipeId": null,
+        "note": "Thanksgiving week; no meals required."
+      },
+      "lunch": {
+        "name": "No meals planned",
+        "dusty": [
+          "No meal planned"
+        ],
+        "sam": [
+          "No meal planned"
+        ],
+        "recipeId": null,
+        "note": "Thanksgiving week; no meals required."
+      },
+      "dinner": {
+        "name": "No meals planned",
+        "dusty": [
+          "No meal planned"
+        ],
+        "sam": [
+          "No meal planned"
+        ],
+        "recipeId": null,
+        "note": "Thanksgiving week; no meals required."
+      },
+      "dayNotes": [
+        "No meals planned."
+      ]
+    },
+    {
+      "day": "Thursday",
+      "date": "2026-11-26",
+      "breakfast": {
+        "name": "No meals planned",
+        "dusty": [
+          "No meal planned"
+        ],
+        "sam": [
+          "No meal planned"
+        ],
+        "recipeId": null,
+        "note": "Thanksgiving week; no meals required."
+      },
+      "lunch": {
+        "name": "No meals planned",
+        "dusty": [
+          "No meal planned"
+        ],
+        "sam": [
+          "No meal planned"
+        ],
+        "recipeId": null,
+        "note": "Thanksgiving week; no meals required."
+      },
+      "dinner": {
+        "name": "No meals planned",
+        "dusty": [
+          "No meal planned"
+        ],
+        "sam": [
+          "No meal planned"
+        ],
+        "recipeId": null,
+        "note": "Thanksgiving week; no meals required."
+      },
+      "dayNotes": [
+        "Thanksgiving; no meals planned."
+      ]
+    },
+    {
+      "day": "Friday",
+      "date": "2026-11-27",
+      "breakfast": {
+        "name": "Eggs, toast and fruit",
+        "dusty": [
+          "eggs",
+          "toast",
+          "fruit"
+        ],
+        "sam": [
+          "eggs",
+          "toast",
+          "fruit"
+        ],
+        "recipeId": null,
+        "note": ""
+      },
+      "lunch": {
+        "name": "Grazing board",
+        "dusty": [
+          "cheeses",
+          "deli meats",
+          "crackers",
+          "fruit"
+        ],
+        "sam": [
+          "cheeses",
+          "deli meats",
+          "crackers",
+          "fruit"
+        ],
+        "recipeId": null,
+        "note": "Easy grazing lunch for guests."
+      },
+      "dinner": {
+        "name": "Southern chicken and dumplings with roasted carrots",
+        "dusty": [
+          "chicken",
+          "chicken broth",
+          "refrigerated biscuit dough for dumplings",
+          "roasted carrots"
+        ],
+        "sam": [
+          "chicken",
+          "chicken broth",
+          "refrigerated biscuit dough for dumplings",
+          "roasted carrots"
+        ],
+        "recipeId": null,
+        "note": "One-pot comfort dinner; shortcut dumplings use refrigerated biscuits. Make enough for guests."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Saturday",
+      "date": "2026-11-28",
+      "breakfast": {
+        "name": "Biscuits and sausage gravy with scrambled eggs",
+        "dusty": [
+          "biscuits",
+          "sausage gravy",
+          "scrambled eggs"
+        ],
+        "sam": [
+          "biscuits",
+          "sausage gravy",
+          "scrambled eggs"
+        ],
+        "recipeId": null,
+        "note": "Use more refrigerated biscuits from Friday's purchase."
+      },
+      "lunch": {
+        "name": "Lunch out",
+        "dusty": [
+          "restaurant meal"
+        ],
+        "sam": [
+          "restaurant meal"
+        ],
+        "recipeId": null,
+        "note": "Eating out; no lunch ingredients needed."
+      },
+      "dinner": {
+        "name": "Mississippi pot roast over mashed potatoes with roasted carrots",
+        "dusty": [
+          "beef chuck roast",
+          "pepperoncini",
+          "ranch seasoning",
+          "au jus seasoning",
+          "butter",
+          "mashed potatoes",
+          "roasted carrots"
+        ],
+        "sam": [
+          "beef chuck roast",
+          "pepperoncini",
+          "ranch seasoning",
+          "au jus seasoning",
+          "butter",
+          "mashed potatoes",
+          "roasted carrots"
+        ],
+        "recipeId": null,
+        "note": "Slow-cook roast during the day; use a family-sized chuck roast."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Sunday",
+      "date": "2026-11-29",
+      "breakfast": {
+        "name": "Overnight cinnamon French toast bake",
+        "dusty": [
+          "brioche or thick-cut bread",
+          "eggs",
+          "milk",
+          "cinnamon",
+          "maple syrup"
+        ],
+        "sam": [
+          "brioche or thick-cut bread",
+          "eggs",
+          "milk",
+          "cinnamon",
+          "maple syrup"
+        ],
+        "recipeId": null,
+        "note": "Assemble Saturday evening and bake Sunday morning."
+      },
+      "lunch": {
+        "name": "Leftovers or sandwiches",
+        "dusty": [
+          "non-rice leftovers or sandwiches"
+        ],
+        "sam": [
+          "non-rice leftovers or sandwiches"
+        ],
+        "recipeId": null,
+        "note": "Flexible lunch from the week's prepared foods."
+      },
+      "dinner": {
+        "name": "Dinner plans; no meal needed",
+        "dusty": [
+          "dinner already arranged"
+        ],
+        "sam": [
+          "dinner already arranged"
+        ],
+        "recipeId": null,
+        "note": "No Sunday dinner cooking planned."
+      },
+      "dayNotes": []
+    }
+  ],
+  "groceries": [
+    "Eggs (shared Monday, Tuesday carbonara, Friday, Saturday and Sunday; size purchase for guests)",
+    "Milk (for sausage gravy and French toast)",
+    "Butter (shared Saturday roast and breakfast baking)",
+    "Carrots (1 family bag, shared Monday, Friday and Saturday)",
+    "Onions and garlic (check pantry)",
+    "Bread for sandwiches and toast (1–2 loaves, as needed)",
+    "Fresh fruit (for Monday and Friday breakfasts/lunches)",
+    "Parmesan cheese (for Tuesday carbonara)",
+    "Ground turkey (1 lb, Monday)",
+    "Baby spinach (1 bag, Monday)",
+    "Rice (1 bag; cook fresh Monday)",
+    "Chipotle mayonnaise (check pantry, Monday)",
+    "Pasta (1 box, Tuesday)",
+    "Bacon (1 package, Tuesday)",
+    "Broccoli (1 bag frozen or fresh, Tuesday)",
+    "Chicken (family-size package for Friday dumplings)",
+    "Chicken broth (2 cartons, Friday)",
+    "Refrigerated biscuits (enough for Friday dumplings and Saturday biscuits)",
+    "Deli meats, cheeses and crackers (Friday grazing board)",
+    "Breakfast sausage (1 package, Saturday gravy)",
+    "Flour (for Saturday sausage gravy; check pantry)",
+    "Beef chuck roast (family-size roast for Saturday)",
+    "Ranch seasoning (1 packet, Saturday)",
+    "Au jus seasoning (1 packet, Saturday)",
+    "Pepperoncini (1 jar, Saturday)",
+    "Potatoes for mashing (1 bag, Saturday)",
+    "Brioche or thick-cut bread (1 loaf, Sunday French toast)",
+    "Cinnamon and maple syrup (check pantry, Sunday)",
+    "Olive oil and general cooking seasonings (check pantry)"
+  ]
+}
