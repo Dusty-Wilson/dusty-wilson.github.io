@@ -1,0 +1,368 @@
+{
+  "id": "2026-12-14",
+  "title": "December 14–20, 2026",
+  "startDate": "2026-12-14",
+  "endDate": "2026-12-20",
+  "updatedAt": "2026-12-15",
+  "days": [
+    {
+      "day": "Monday",
+      "date": "2026-12-14",
+      "breakfast": {
+        "name": "MIND smoothie with eggs",
+        "dusty": [
+          "1 MIND smoothie",
+          "2 eggs"
+        ],
+        "sam": [
+          "1 MIND smoothie",
+          "1 egg"
+        ],
+        "recipeId": null,
+        "note": "Weekday default breakfast."
+      },
+      "lunch": {
+        "name": "Chicken Caesar wraps",
+        "dusty": [
+          "cooked chicken",
+          "Caesar salad kit",
+          "spinach tortillas"
+        ],
+        "sam": [
+          "cooked chicken",
+          "Caesar salad kit",
+          "spinach tortillas"
+        ],
+        "recipeId": "chicken-caesar-wraps",
+        "note": "Use leftover chicken if available; keep lunch simple before pasta night."
+      },
+      "dinner": {
+        "name": "Mediterranean bowls",
+        "dusty": [
+          "turkey sausage",
+          "freshly cooked rice",
+          "broccoli",
+          "carrots",
+          "tzatziki"
+        ],
+        "sam": [
+          "turkey sausage",
+          "freshly cooked rice",
+          "broccoli",
+          "carrots",
+          "tzatziki"
+        ],
+        "recipeId": "mediterranean-bowls",
+        "note": "Cook rice fresh; do not reuse cooked rice."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Tuesday",
+      "date": "2026-12-15",
+      "breakfast": {
+        "name": "Local coffee-shop breakfast",
+        "dusty": [
+          "coffee-shop breakfast sandwich",
+          "coffee or tea"
+        ],
+        "sam": [
+          "coffee-shop breakfast sandwich",
+          "coffee or tea"
+        ],
+        "recipeId": null,
+        "note": "Tuesday breakfast default."
+      },
+      "lunch": {
+        "name": "Leftover Mediterranean bowls",
+        "dusty": [
+          "leftover turkey sausage",
+          "leftover broccoli and carrots",
+          "tzatziki"
+        ],
+        "sam": [
+          "leftover turkey sausage",
+          "leftover broccoli and carrots",
+          "tzatziki"
+        ],
+        "recipeId": "mediterranean-bowls",
+        "note": "Reheat leftovers; cook no new rice for lunch if possible."
+      },
+      "dinner": {
+        "name": "Spaghetti and meatballs",
+        "dusty": [
+          "spaghetti",
+          "marinara sauce",
+          "meatballs"
+        ],
+        "sam": [
+          "spaghetti",
+          "marinara sauce",
+          "meatballs"
+        ],
+        "recipeId": "spaghetti-meatballs",
+        "note": "Tuesday pasta night."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Wednesday",
+      "date": "2026-12-16",
+      "breakfast": {
+        "name": "MIND smoothie with eggs",
+        "dusty": [
+          "1 MIND smoothie",
+          "2 eggs"
+        ],
+        "sam": [
+          "1 MIND smoothie",
+          "1 egg"
+        ],
+        "recipeId": null,
+        "note": "Weekday default breakfast."
+      },
+      "lunch": {
+        "name": "Leftover spaghetti and meatballs",
+        "dusty": [
+          "leftover spaghetti",
+          "leftover meatballs",
+          "marinara"
+        ],
+        "sam": [
+          "leftover spaghetti",
+          "leftover meatballs",
+          "marinara"
+        ],
+        "recipeId": "spaghetti-meatballs",
+        "note": "Easy reheat lunch."
+      },
+      "dinner": {
+        "name": "Glazed salmon bowls",
+        "dusty": [
+          "skinless salmon",
+          "garlic",
+          "soy sauce",
+          "sriracha",
+          "honey",
+          "olive oil",
+          "freshly cooked rice",
+          "avocado"
+        ],
+        "sam": [
+          "skinless salmon",
+          "garlic",
+          "soy sauce",
+          "sriracha",
+          "honey",
+          "olive oil",
+          "freshly cooked rice",
+          "avocado"
+        ],
+        "recipeId": "glazed-salmon-bowls",
+        "note": "Cook rice fresh and serve immediately; do not reuse cooked rice."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Thursday",
+      "date": "2026-12-17",
+      "breakfast": {
+        "name": "MIND smoothie with eggs",
+        "dusty": [
+          "1 MIND smoothie",
+          "2 eggs"
+        ],
+        "sam": [
+          "1 MIND smoothie",
+          "1 egg"
+        ],
+        "recipeId": null,
+        "note": "Weekday default breakfast."
+      },
+      "lunch": {
+        "name": "Broccoli cheddar soup leftovers",
+        "dusty": [
+          "leftover broccoli cheddar soup"
+        ],
+        "sam": [
+          "leftover broccoli cheddar soup"
+        ],
+        "recipeId": "broccoli-cheddar-soup",
+        "note": "Make extra soup at dinner for lunch use."
+      },
+      "dinner": {
+        "name": "Broccoli cheddar soup",
+        "dusty": [
+          "broccoli",
+          "cheddar cheese",
+          "broth"
+        ],
+        "sam": [
+          "broccoli",
+          "cheddar cheese",
+          "broth"
+        ],
+        "recipeId": "broccoli-cheddar-soup",
+        "note": "Simple soup night with planned leftovers for Friday lunch."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Friday",
+      "date": "2026-12-18",
+      "breakfast": {
+        "name": "Local coffee-shop breakfast",
+        "dusty": [
+          "coffee-shop breakfast sandwich",
+          "coffee or tea"
+        ],
+        "sam": [
+          "coffee-shop breakfast sandwich",
+          "coffee or tea"
+        ],
+        "recipeId": null,
+        "note": "Friday breakfast default."
+      },
+      "lunch": {
+        "name": "Leftover broccoli cheddar soup",
+        "dusty": [
+          "leftover broccoli cheddar soup"
+        ],
+        "sam": [
+          "leftover broccoli cheddar soup"
+        ],
+        "recipeId": "broccoli-cheddar-soup",
+        "note": "Use Thursday leftovers."
+      },
+      "dinner": {
+        "name": "Takeout in Cookeville",
+        "dusty": [
+          "takeout dinner of choice"
+        ],
+        "sam": [
+          "takeout dinner of choice"
+        ],
+        "recipeId": null,
+        "note": "Practical takeout suggestion: The Iron Kitchen or El Compa Tacos."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Saturday",
+      "date": "2026-12-19",
+      "breakfast": {
+        "name": "Pancakes",
+        "dusty": [
+          "pancakes",
+          "fruit or eggs if desired"
+        ],
+        "sam": [
+          "pancakes",
+          "fruit or eggs if desired"
+        ],
+        "recipeId": null,
+        "note": "Saturday breakfast default."
+      },
+      "lunch": {
+        "name": "Simple lunch",
+        "dusty": [
+          "sandwich or salad"
+        ],
+        "sam": [
+          "sandwich or salad"
+        ],
+        "recipeId": null,
+        "note": "Keep lunch flexible."
+      },
+      "dinner": {
+        "name": "Chicken fajitas",
+        "dusty": [
+          "chicken",
+          "bell peppers and onions",
+          "fajita seasoning",
+          "tortillas"
+        ],
+        "sam": [
+          "chicken",
+          "bell peppers and onions",
+          "fajita seasoning",
+          "tortillas"
+        ],
+        "recipeId": "chicken-fajitas",
+        "note": "Home-cooked dinner with simple prep."
+      },
+      "dayNotes": []
+    },
+    {
+      "day": "Sunday",
+      "date": "2026-12-20",
+      "breakfast": {
+        "name": "Flexible breakfast",
+        "dusty": [
+          "breakfast of choice"
+        ],
+        "sam": [
+          "breakfast of choice"
+        ],
+        "recipeId": null,
+        "note": "Sunday is flexible."
+      },
+      "lunch": {
+        "name": "Leftover chicken fajitas",
+        "dusty": [
+          "leftover chicken fajitas"
+        ],
+        "sam": [
+          "leftover chicken fajitas"
+        ],
+        "recipeId": "chicken-fajitas",
+        "note": "Use remaining fajita filling for an easy lunch."
+      },
+      "dinner": {
+        "name": "Takeout in Cookeville",
+        "dusty": [
+          "takeout dinner of choice"
+        ],
+        "sam": [
+          "takeout dinner of choice"
+        ],
+        "recipeId": null,
+        "note": "Second practical takeout suggestion: pizza with a salad, or a chicken bowl/wrap."
+      },
+      "dayNotes": []
+    }
+  ],
+  "groceries": [
+    "Turkey sausage",
+    "Fresh rice",
+    "Broccoli",
+    "Carrots",
+    "Tzatziki",
+    "Eggs",
+    "Coffee-shop breakfast items",
+    "Cooked chicken for wraps or leftover use",
+    "Caesar salad kit",
+    "Spinach tortillas",
+    "Spaghetti",
+    "Marinara sauce",
+    "Meatballs",
+    "Skinless salmon",
+    "Garlic",
+    "Soy sauce",
+    "Sriracha",
+    "Honey",
+    "Olive oil",
+    "Avocados",
+    "Broccoli for soup",
+    "Cheddar cheese",
+    "Broth",
+    "Chicken",
+    "Bell peppers",
+    "Onions",
+    "Fajita seasoning",
+    "Tortillas",
+    "Pancake ingredients",
+    "Fruit",
+    "Sandwich or salad fixings"
+  ]
+}
